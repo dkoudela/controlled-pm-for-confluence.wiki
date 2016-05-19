@@ -1,0 +1,1 @@
+* [Release 1.0](http://www.davidkoudela.cz/github/ControlledPmForConfluence/target/release/v1.0/jacoco/)
