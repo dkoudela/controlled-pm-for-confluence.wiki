@@ -4,3 +4,7 @@
 [[images/CreateDocument01.png]]
 4. Choose the template you would like to create and click on Create:
 [[images/CreateDocument02.png]]
+5. Fill the document:
+[[images/CreateDocument04.png]]
+6. Click on Save
+
