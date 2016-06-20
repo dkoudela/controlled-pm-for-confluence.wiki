@@ -5,7 +5,9 @@ Controlled PM for Confluence provides document templates (Confluence blueprints)
 * Available Document templates:
  * Benefits Review Plan
  * Business Case
+ * Checkpoint Report
  * Communication Management Strategy
+ * Configuration Item Record
  * Daily Log
  * End Project Report
  * End Stage Report
@@ -14,10 +16,12 @@ Controlled PM for Confluence provides document templates (Confluence blueprints)
  * Issue Register
  * Lessons Log
  * Plan
+ * Product Description
  * Project Brief
  * Project Product Description
  * Quality Register
  * Risk Register
+ * Work Package
 
 ## Release Notes
 Release notes are described on the project [release page](https://github.com/dkoudela/controlled-pm-for-confluence/releases)
