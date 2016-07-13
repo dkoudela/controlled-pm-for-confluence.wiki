@@ -14,7 +14,9 @@ Controlled PM for Confluence provides document templates (Confluence blueprints)
  * Exception Report
  * Highlight Report
  * Issue Register
+ * Issue Report
  * Lessons Log
+ * Lessons Report
  * Plan
  * Product Description
  * Project Brief
