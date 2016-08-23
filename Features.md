@@ -19,7 +19,9 @@ Controlled PM for Confluence provides document templates (Confluence blueprints)
  * Lessons Report
  * Plan
  * Product Description
+ * Product Status Account
  * Project Brief
+ * Project Initiation Documentation
  * Project Product Description
  * Quality Management Strategy
  * Quality Register
